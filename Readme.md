@@ -15,3 +15,15 @@ them into your local branch (essentially fetch + merge).
 Merge – Combining changes from different branches (or from a remote)
 into one branch, resolving conflicts if needed.
 
+branching:
+
+Main- The primary branch. Every commit on main is supposed to be deployable.
+In most professional envs, it is often protected.
+
+dev- the integration branch for ongoing work. Features are merged here first
+for testing before being promoted to main
+
+feature/*- temp branches for developing single features. branched off dev; 
+and worked on in isolation, then merged back, and deleted. 
+
+
