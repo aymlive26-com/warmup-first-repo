@@ -26,4 +26,18 @@ for testing before being promoted to main
 feature/*- temp branches for developing single features. branched off dev; 
 and worked on in isolation, then merged back, and deleted. 
 
+what git solves in collaborative dev envs:
 
+version control is incredibly important when multiple devs are collaborating
+on a project:
+
+- multiple people editing the same file can merge their work without conflicts
+- everyone can work in parallel with ther oen copy and then merge later, 
+without having to wait for checkouts.
+- every change is documented and reversible, so if anything breaks, you can
+fix it wit ease
+- branches like feature help you exprirement while isolating what you do with
+others
+
+Git enables safe, parallel, traceable, and flexible collaboration without a 
+single point of failure or bottleneck
